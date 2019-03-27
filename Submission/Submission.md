@@ -76,7 +76,7 @@ There are three mandatory elements of a project description:
 * Summary: a brief paragraph summarizing your project's approach and results. Include at least one key argument why your project will have a positive impact.
 * One-pager: a more detailed explanation of the interest and potential of your project. Remember, the jury will be composed of experts in AI and healthcare.
 
-## Optional Elements
+## Optional elements
 You might also choose to include additional elements that highlight the strength of your submission. Including one or more of these elements is entirely option, thought it might be instrumental in convincing the judges that your project deserves to be the global winner.
 * Provide a video or presentation of your idea
 * Provide case studies, market analysis, deployment strategies, or any other analysis that demonstrates the _realistic_ potential of your project to make the world a better place.
