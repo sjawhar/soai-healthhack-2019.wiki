@@ -6,33 +6,6 @@ in healthcare, and this page contains everything you need to know to have a grea
 
 All are welcome, so grab your laptop and charger and let's make the data lit!
 
-## Logistics
-
-### Where?
-
-Accenture Digital Hub  
-Raffles City Tower (Level 31)  
-250 N Bridge Road  
-Singapore
-
-### When?
-
-30th March 14:00 to 31st March 19:00
-
-| Time             | Event                                 |
-|------------------|---------------------------------------|
-| **30th March**   | **DAY ONE**                           |
-| 1300 - 1345      | Registration                          |
-| 1400 - 1530      | Opening Address                       |
-| 1530 - 2359      | HACK!                                 |
-| **31st March**   | **DAY TWO**                           |
-| 0000 - 1530      | KEEP HACKING!                         |
-| 1530             | **DEADLINE:** Code submission         |
-| 1600             | **DEADLINE:** Presentation submission |
-| 1600 - 1730      | Judging, optional networking & games  |
-| 1730             | Announcement of local winner          |
-| 1730 - 1900      | Networking                            |
-
 ## Challenges
 
 ### Challenge 1
@@ -56,3 +29,21 @@ Singapore
 **Details**: Predict when an upcoming period will most likely start next for a given female user.
 Bear in mind that different females have different cycles and some have irregular period cycles.  
 **Data**: TODO 
+
+## Schedule and Deadlines
+
+30th March 14:00 to 31st March 19:00
+
+| Time             | Event                                      |
+|------------------|--------------------------------------------|
+| **30th March**   | **DAY ONE**                                |
+| 1300 - 1345      | Registration                               |
+| 1400 - 1530      | Opening Address                            |
+| 1530 - 2359      | HACK!                                      |
+| **31st March**   | **DAY TWO**                                |
+| 0000 - 1530      | KEEP HACKING!                              |
+| 1530             | **DEADLINE:** Submission repo final commit |
+| 1600             | **DEADLINE:** Presentation                 |
+| 1600 - 1730      | Judging, optional networking & games       |
+| 1730             | Announcement of local winner               |
+| 1730 - 1900      | Networking                                 |

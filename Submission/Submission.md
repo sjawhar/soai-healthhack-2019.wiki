@@ -89,9 +89,3 @@ You might also choose to include additional elements that highlight the strength
 Include an open-source license in your submission repository. If you don't know how to do this, please refer to [GitHub's documentation on adding a license to a repository](https://help.github.com/en/articles/adding-a-license-to-a-repository).
 
 We recommend that teams use the "GNU General Public License 3.0" license.
-
-# Presentation
-Are you ready to apply your _Shark Tank_ skills? The final stage of the hackathon is presenting your project to a panel of judges. After the code submission deadline, your team will have 30 minutes to prepare a PowerPoint or Google Slides presentation. This presentation should include the project description details you included in your submission repo README. Your team will have 4 minutes to present, followed by 2 minutes of Q&A with the judges.
-
-# Have Fun 😉
-It's an exciting time to be alive, and you are already at the forefront of the AI revolution. So enjoy the ride!
