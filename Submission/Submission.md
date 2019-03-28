@@ -3,17 +3,17 @@ Below are the detailed guidelines for submitting your work. Only work that is su
 ## GitHub submission repository
 * All work for the HealthHack must be submitted to a GitHub repository.
 * After the start of the hackathon, your team will be given a codename by the organizers. You must create a new GitHub repository using this codename for your submission, and all work for your submission must be contained in this repository.
-* You have 24 hours between the creation of your submission repo on GitHub and the last commit. Pushing any commit to your submission repository more than 24 hours after its creation will lead to your submission being disqualified.
+* You have 24 hours between the start of the hackathon period and the last commit in your submission repo. Pushing any commit to your submission repository after 15:30 on March 31 will lead to your submission being disqualified.
 
 Example of a valid submission:
 * New repository created using the team codename
-* March 30th @ 13:12: First commit
-* March 31st @ 13:09: Last Commit 
+* March 30th @ 15:35: First commit
+* March 31st @ 15:29: Last Commit 
 
 Example of submission that will be disqualified:
 * Using a a pre-existing GitHub repository; OR
-* March 30th @ 13:12: First commit
-* March 31st @ 13:13: Last Commit
+* March 30th @ 15:35: First commit
+* March 31st @ 15:31: Last Commit
 
 You can find an example of a good submission repository here: [https://github.com/remiconnesson/sleepy_banach](https://github.com/remiconnesson/sleepy_banach)
 
@@ -68,7 +68,7 @@ To make sure that we can reproduce your model, try to remove as much randomness 
 * If you used a random split for splitting between train and valid sets, save the random seed in your submission and export the split to a CSV file.
 
 ## Project description
-Your submission repo must also include a brief description of your project. This information must be clearly written in your submission repo's README.md. Any changes to your project's README must be committed before the end of the 24-hour submission deadline. Pushing a commit to the README after the deadline will disqualify your project.
+Your submission repo must also include a brief description of your project. This information must be clearly written in your submission repo's README.md. Any changes to your project's README must be committed before the submission deadline on March 31 at 15:30. Pushing a commit to the README after the deadline will disqualify your project.
 
 ### Mandatory elements
 There are three mandatory elements of a project description:
