@@ -1,4 +1,4 @@
-# School of AI 2019 Global Healthcare Hackathon
+# School of AI 2019 Global Healthcare Hackathon (Singapore chapter)
 
 Welcome to #HealthHack, the School of AI's 2019 Global Healthcare Hackathon!
 Our goal is to leverage our collective skill to make a real impact on real problems
