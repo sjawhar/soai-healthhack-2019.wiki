@@ -1,6 +1,6 @@
 Below are the detailed guidelines for submitting your work. Only work that is submitted can be judged. Ask any of the volunteers at the event and they can help with your submission questions.
 
-# GitHub submission repository
+## GitHub submission repository
 * All work for the HealthHack must be submitted to a GitHub repository.
 * After the start of the hackathon, your team will be given a codename by the organizers. You must create a new GitHub repository using this codename for your submission, and all work for your submission must be contained in this repository.
 * You have 24 hours between the creation of your submission repo on GitHub and the last commit. Pushing any commit to your submission repository more than 24 hours after its creation will lead to your submission being disqualified.
@@ -26,7 +26,7 @@ There will also be a lot of people at each site that can answer questions regard
 
 Your trained models can be saved somewhere other than your submission repo. However, your submission repo must include instruction on how to download the model. In addition, judges will verify the timestamp of upload and the last modification for the model.
 
-# Installation instructions
+## Installation instructions
 
 Please provide clear instructions on how to install the software needed to run your project, so we can judge your work. We recommend the following:
 
@@ -58,7 +58,7 @@ If your submission uses the latest conda and tensorflow / pytorch, your installa
 
 Test your instructions from a fresh clone of your repository. You should be able to install the solution in under 10 mins. Complex instructions will lead either to a reduction in your final score or disqualification.
 
-# Reproducing your results
+## Reproducing your results
 
 We will be retraining your models to verify the results you claim. If you claim results better than the state-of-the-art, we should be able to reproduce those results. If you claim a 3% improvement, we should be able to observe a 3% improvement when we train the model on our side. **If we cannot reproduce your results, your submission will be disqualified.**
 
@@ -67,25 +67,25 @@ To make sure that we can reproduce your model, try to remove as much randomness 
 * If you are using a script, provide the script used for training the final submission along with instructions on how to use it.
 * If you used a random split for splitting between train and valid sets, save the random seed in your submission and export the split to a CSV file.
 
-# Project description
+## Project description
 Your submission repo must also include a brief description of your project. This information must be clearly written in your submission repo's README.md. Any changes to your project's README must be committed before the end of the 24-hour submission deadline. Pushing a commit to the README after the deadline will disqualify your project.
 
-## Mandatory elements
+### Mandatory elements
 There are three mandatory elements of a project description:
 * Tagline: a one-sentence summary of the purpose of your project
 * Summary: a brief paragraph summarizing your project's approach and results. Include at least one key argument why your project will have a positive impact.
 * One-pager: a more detailed explanation of the interest and potential of your project. Remember, the jury will be composed of experts in AI and healthcare.
 
-## Optional elements
+### Optional elements
 You might also choose to include additional elements that highlight the strength of your submission. Including one or more of these elements is entirely option, thought it might be instrumental in convincing the judges that your project deserves to be the global winner.
 * Provide a video or presentation of your idea
 * Provide case studies, market analysis, deployment strategies, or any other analysis that demonstrates the _realistic_ potential of your project to make the world a better place.
 
-## Example
+### Example
 * **Tagline:** A new cost-effective way of doing data augmentation for medical images
 * **Summary:** By doing SuperRandomTechnique with Exponential Shooting Stars <_be succinct and clear_> we managed to break state-of-the-art in 10 different categories with off the shelf training strategy and pre-trained models. It matters a lot because classical data augmentation strategies don't produce new realistic samples. _(link to articles proving this)._ For the type of data we trained on, the cost of one real sample is about 25000$ (_links to proof_), so this strategy can help spark innovation in the medical space and help spread health care in XXX as we will show in detail in our one-page article.
 
-# Include an open-source license
+## Open-source license
 Include an open-source license in your submission repository. If you don't know how to do this, please refer to [GitHub's documentation on adding a license to a repository](https://help.github.com/en/articles/adding-a-license-to-a-repository).
 
 We recommend that teams use the "GNU General Public License 3.0" license.

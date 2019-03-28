@@ -9,7 +9,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Mandatory elements](#user-content-mandatory-elements)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Optional elements](#user-content-optional-elements)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Example](#user-content-example)  
-&nbsp;&nbsp;[Include an open-source license](#user-content-include-an-open-source-license)  
+&nbsp;&nbsp;[Open-source license](#user-content-include-an-open-source-license)  
 &nbsp;&nbsp;[Presentation](#user-content-presentation)  
 &nbsp;&nbsp;[Have Fun 😉](#user-content-have-fun-)  
 [Presentation](Presentation)  

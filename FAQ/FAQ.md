@@ -1,8 +1,8 @@
-### Eligbility
+## Eligbility
 **Q: I am an intern with Accenture. Is my team eligible to win a prize?**  
 A: No. Accenture has set the rule that a team containing any member who was employed or formerly employed by Accenture in any capacity would not be eligible to win a prize.
 
-### Registration
+## Registration
 
 **Q: What's the process for registration?**  
 A: If you have already submitted your name and IC to Karthik Naga, you may proceed to the gates at the lobby.
@@ -20,7 +20,7 @@ A: Yes, via EventBrite. In addition, the team members will need to formally form
 **Q: Can team members join remotely?**  
 A: No, all team members must be physically present in Singapore during the weekend of the hackathon. If there are any extenuating circumstances (injury, etc), you may email the organizers for an exemption to this rule. They will be evaluated on a case by case basis.
 
-### Rules
+## Rules
 **Q: What should I do if my team's submission requires specific packges to run?**  
 A: This must be clearly documented. Please see the [Submission](Submission) section for more details.
 
@@ -30,6 +30,6 @@ A: The team's submitted code must be open-source for everyone to be able to read
 **Q: If my team makes a submission for the pslove challenge, are we also eligible to win the global or Singapore challenged?**  
 A: Yes! Teams that enter any pslove challenge are also eligible for global and Singapore prizes as long as they are not Accenture employees.
 
-### Judging
+## Judging
 **Q: Does my team's presentation affect our chances of winning a challenge?**  
 A: The quality of the code, innovation, and application to healthcare are what impact the chances of winning a challenge. Your presentation is a chance to showcase your project's excellence in these areas, which might not readily be observed otherwise.
