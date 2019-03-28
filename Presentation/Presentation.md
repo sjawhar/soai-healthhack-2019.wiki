@@ -2,3 +2,4 @@ Are you ready to apply your _Shark Tank_ skills? The final stage of the hackatho
 * After the code submission deadline, your team will have 30 minutes to prepare a PowerPoint or Google Slides presentation.
 * This presentation should include the project description details you included in your submission repo README (see [Submission](Submission) for details).
 * Your team will have 4 minutes to present, followed by 2 minutes of Q&A with the judges.
+* Submit your presentation slide to TODO
