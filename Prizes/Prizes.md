@@ -17,12 +17,12 @@
 **Eligibility:** Your team must solve the pslove challenge, and your team must **not** include any pslove employees  
 **Decision available:** pslove will announce the winning team in mid-April.  
 **Judges:**
-- Caleb Leow, Head of Business Development at pslove
-- TODO
+- Tan Peck Ying, Co-founder, CEO, pslove
+- Caleb Leow, Co-founder, Head of Business Development, pslove
 
 ## Singapore Winner
 **Amount:** USD 2,000  
-**Eligibility:** Your team must **not** include any Accenture employees, and all members must reside in Sinagpore.  
+**Eligibility:** Your team must **not** include any Accenture employees, and all members must reside in Singapore.  
 **Decision available:** The Singapore winner will be announced a the end of #HealthHack on 31st March.  
 **Judges:**
 - Gautam Anand, CTO and Co-founder of TECHCHOIX
