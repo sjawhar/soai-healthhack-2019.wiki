@@ -1,6 +1,6 @@
 ## Eligibility
 **Q: I am an intern with Accenture. Is my team eligible to win a prize?**  
-A: No. Accenture has set the rule that a team containing any member who was employed or formerly employed by Accenture in any capacity would not be eligible to win a prize.
+A: No. Accenture has set the rule that a team containing any member who is currently employed by Accenture in any capacity would not be eligible to win a prize.  Former employees of Accenture are eligible for prizes.
 
 ## Registration
 
