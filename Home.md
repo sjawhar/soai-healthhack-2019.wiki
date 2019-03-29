@@ -8,7 +8,7 @@ All are welcome, so grab your laptop and charger and let's make the data lit!
 
 ## Challenges
 
-Will be revealed on 30 March 2019 at 3:30 PM!
+Will be revealed on 30 March 2019 at 3:30 PM!  Watch this space!
 
 ## Schedule and Deadlines
 
