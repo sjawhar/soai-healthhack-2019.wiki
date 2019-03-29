@@ -4,7 +4,7 @@ fairness rules.
 
 ## Fairness Rules
 * Your team must contain between 1 and 5 total members.
-* Your submission repo must follow the guidelines explain in the [Submission](Submission) section.
+* Your submission repo must follow the guidelines explained in the [Submission](Submission) section.
 * All code must be written **AFTER** the start of the HealthHack on March 30th at 15:30. No code written prior to that time may be used.
 * No copying of another team's work
 * If your submission uses open-source code that was not written by a team member, the source must be cited.
