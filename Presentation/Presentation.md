@@ -1,5 +1,5 @@
 Are you ready to apply your _Shark Tank_ skills? The final stage of the hackathon is presenting your project to a panel of judges:
-* After the code submission deadline, your team will have 30 minutes to finalize your PowerPoint or Google Slides presentation (our advice is to also work on this during the 24 hours to ensure you have enough time to complete it).
+* After the code submission deadline, your team will have 30 minutes to finalize and submit your PowerPoint or Google Slides presentation, though you might want to start working on your presentation during the 24 hours of the hackathon to ensure you have enough time to complete it.
+* You must upload your slides to the [Google Drive presentation folder](https://drive.google.com/drive/folders/12ol6Sj5bjSFJSnMrct0yfruIg7ADCbor?usp=sharing) by 16:00 on March 31st by. **Make sure you upload your presentation to the folder with your team's codename.**
 * This presentation should include the project description details you included in your submission repo README (see [Submission](Submission) for details).
 * Your team will have 4 minutes to present, followed by 2 minutes of Q&A with the judges.
-* Submit your presentation slide to TODO

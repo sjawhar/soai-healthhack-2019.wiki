@@ -5,7 +5,7 @@
 [Presentation](Presentation)  
 [Resources](Resources)  
 **FAQ**  
-&nbsp;&nbsp;[Eligbility](#eligbility)  
+&nbsp;&nbsp;[Eligibility](#eligibility)  
 &nbsp;&nbsp;[Registration](#registration)  
 &nbsp;&nbsp;[Rules](#rules)  
 &nbsp;&nbsp;[Judging](#judging)  

@@ -17,8 +17,8 @@
 **Eligibility:** Your team must solve the pslove challenge, and your team must **not** include any pslove employees  
 **Decision available:** pslove will announce the winning team in mid-April.  
 **Judges:**
-- Tan Peck Ying, Co-founder, CEO, pslove
-- Caleb Leow, Co-founder, Head of Business Development, pslove
+- Tan Peck Ying, Co-founder and CEO of pslove
+- Caleb Leow, Co-founder and Head of Business Development at pslove
 
 ## Singapore Winner
 **Amount:** USD 2,000  
