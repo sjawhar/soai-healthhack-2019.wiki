@@ -1,6 +1,6 @@
 **Challenges and Deadlines**  
 [Prizes](Prizes)  
-[Rules](Rules)  
+[Rules and Judging](Rules)  
 [Submission](Submission)  
 [Presentation](Presentation)  
 [Resources](Resources)  

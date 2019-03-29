@@ -1,6 +1,6 @@
 [Challenges and Deadlines](Home)
 [Prizes](Prizes)  
-**Rules**  
+**Rules and Judging**  
 &nbsp;&nbsp;[Fairness Rules](#fairness-rules)  
 &nbsp;&nbsp;[Judging Criteria](#judging-criteria)  
 [Submission](Submission)  

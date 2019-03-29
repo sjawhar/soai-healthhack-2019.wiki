@@ -1,6 +1,6 @@
 [Challenges and Deadlines](Home)
 [Prizes](Prizes)  
-[Rules](Rules)  
+[Rules and Judging](Rules)  
 **Submission**  
 &nbsp;&nbsp;[GitHub submission repository](#user-content-github-submission-repository)  
 &nbsp;&nbsp;[Installation instructions](#user-content-installation-instructions)  

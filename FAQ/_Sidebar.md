@@ -1,11 +1,11 @@
 [Challenges and Deadlines](Home)
 [Prizes](Prizes)  
-[Rules](Rules)  
+[Rules and Judging](Rules)  
 [Submission](Submission)  
 [Presentation](Presentation)  
 [Resources](Resources)  
 **FAQ**  
 &nbsp;&nbsp;[Eligibility](#eligibility)  
 &nbsp;&nbsp;[Registration](#registration)  
-&nbsp;&nbsp;[Rules](#rules)  
+&nbsp;&nbsp;[Rules and Judging](#rules)  
 &nbsp;&nbsp;[Judging](#judging)  

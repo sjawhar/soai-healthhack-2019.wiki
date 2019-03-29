@@ -4,6 +4,7 @@ Below are the detailed guidelines for submitting your work. Only work that is su
 * All work for #HealthHack must be submitted to a GitHub repository.
 * After the start of the hackathon, your team will be given a codename by the organizers. You must create a new GitHub repository using this codename for your submission, and all work for your submission must be contained in this repository.
 * You have 24 hours between the start of the hackathon period and the last commit in your submission repo. Pushing any commit to your submission repository after 15:30 on March 31 will lead to your submission being disqualified.
+* An organizer will visit your team to collect the link to your submission repo in the first hours of the hackathon.
 
 Example of a valid submission:
 * New repository created using the team codename
