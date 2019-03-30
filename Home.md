@@ -25,6 +25,9 @@ Background and dataset:
 https://docs.google.com/forms/d/e/1FAIpQLSdcWrbhRqY6W2PE_uq0xLHTpITA0G_EhCxqS7TWN9JIgKKObA/viewform  
 Presentation: https://bit.ly/2VbapdP
 
+## Presentation Submission
+[Google Drive submission folder](https://drive.google.com/drive/folders/12ol6Sj5bjSFJSnMrct0yfruIg7ADCbor?usp=sharing)
+
 ## Schedule and Deadlines
 
 30th March 14:00 to 31st March 19:00
