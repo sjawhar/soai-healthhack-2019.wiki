@@ -22,8 +22,7 @@ How to download pictures: https://github.com/bsirmacek/ISIC-Archive-Downloader
 4. pslove challenge  
 Background and dataset: 
 **(please note that the password to the data zip file is available in the Google Form)**
-https://docs.google.com/forms/d/e/1FAIpQLSdcWrbhRqY6W2PE_uq0xLHTpITA0G_EhCxqS7TWN9JIgKKObA/viewform
-
+https://docs.google.com/forms/d/e/1FAIpQLSdcWrbhRqY6W2PE_uq0xLHTpITA0G_EhCxqS7TWN9JIgKKObA/viewform  
 Presentation: https://bit.ly/2VbapdP
 
 ## Schedule and Deadlines
